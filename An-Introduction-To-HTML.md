@@ -94,7 +94,7 @@ app.run()
 
 You'll notice that we've added something else to our `import` statement - something called `render_template`.  Python lets us import multiple things from one package, and `render_template` is a super important function that lets us display HTML files.  Then, inside of your function, replace the string of HTML with the line indicated there.  This function will look inside of our `templates` folder and try to find a file called "first_html.html" and then display it.  Copy and paste your previous HTML file into that folder, and then run this script.  You should be able to go to `localhost` and still see the same webpage!
 
-Congratulations!  You've rendered your first HTML webpage with Flask!
+Congratulations!  You've rendered your first HTML webpage with Flask!  Next we're going to talk about conditional statements in Python, and how we can use that to affect our web pages.
 
 
   [1]: http://en.wikipedia.org/wiki/HTML5

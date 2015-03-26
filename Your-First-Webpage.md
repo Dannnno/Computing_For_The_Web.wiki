@@ -14,15 +14,17 @@ If you don't get any errors from that, everything is working and you can exit th
 ## Hello, World!
 The typical starting program for any programming language is a "Hello World" application, so I see no reason to diverge.  Type the following into a file called "firstwebpage.py".  Don't worry if you don't understand it all - I'll explain it to you in a moment.
 
-    import flask
+```python
+import flask
 
-    app = flask.Flask(__name__)
+app = flask.Flask(__name__)
 
-    @app.route('/')
-    def index():
-        return "Hello, World!"
+@app.route('/')
+def index():
+    return "Hello, World!"
 
-    app.run()
+app.run()
+```
 
 Then from the command line navigate to the correct directory (go check the last lesson if you need any tips) and enter
 

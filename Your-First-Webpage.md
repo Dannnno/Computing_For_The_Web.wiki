@@ -56,17 +56,6 @@ Try and make a few more webpages.  Make one for:
   - '/email' that has your email address
   - and something else of your own choosing
 
-Play around with the things you've learned in this section until you get comfortable with them.  Next we get to learn about conditional statements.
-
-
-
-
-
-
-
-
-
-
-
+Play around with the things you've learned in this section until you get comfortable with them.  Next we get to learn how to make more interesting web pages using HTML.
 
   [1]: http://flask.pocoo.org/

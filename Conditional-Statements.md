@@ -83,11 +83,11 @@ These are booleans - they mean truth and falsehood.
 Numbers can be 'truthy' too!  Any non-zero number is considered `True` by Python.
 
 ```python
-"Hi", "I'm a truthy string", 'So am I!'
+"Hi", "I'm a truthy string", 'So am I!', " "
 ""
 ```
 
-The empty string (denoted as `""` or `''`) is considered 'non-truthy', while all other strings are 'truthy'.
+The empty string (denoted as `""` or `''`) is considered 'non-truthy', while all other strings are 'truthy'.  Make sure you note that an empty string is not the same as a string with only whitespace - `"     "` is a string of spaces and is truthy!
 
 There are a lot more data types in Python, and each of them is handled differently.  We'll talk about them as they come up, or you can try them out yourself!
 

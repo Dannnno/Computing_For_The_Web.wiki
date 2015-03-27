@@ -27,4 +27,6 @@ My goal is to try a different, more integrated approach.  The idea is simple - e
     <li>Databases - in particular sqlite</li>
 </ul>
 
+Lastly, you should know that there is a lot to learn that I won't be showing you - aspects of the different languages and tools we'll be using, as well as generally important principles of computer science.  My goal is to teach you how to build a website from nothing, and I hope I'll do that well (and inspire you to learn more about all of these things)!
+
 I hope you enjoy the ride!

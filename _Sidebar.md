@@ -6,6 +6,7 @@
         <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Your-First-Webpage>Your First Webpage</a></li>
         <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/An-Introduction-To-HTML>An Introduction to HTML</a></li>
         <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Conditional-Statements>Conditional Statements</a></li>
+        <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Templates>Templates</a></li>
     </ul>
 </ul>
 

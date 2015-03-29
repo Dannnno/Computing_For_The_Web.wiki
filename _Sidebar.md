@@ -11,5 +11,6 @@
         <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Iteration>Iteration</a></li>
         <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Collections-With-Templates>Collections with Templates</a></li>
     </ul>
+    <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Prettifying-Your-Website>Prettifying your Website</li>
 </ul>
 

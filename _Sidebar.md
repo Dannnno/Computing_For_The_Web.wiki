@@ -9,6 +9,7 @@
         <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Templates>Templates</a></li>
         <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Collections>Collections</a></li>
         <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Iteration>Iteration</a></li>
+        <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Collections-With-Templates>Collections with Templates</a></li>
     </ul>
 </ul>
 

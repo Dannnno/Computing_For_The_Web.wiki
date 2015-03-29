@@ -172,6 +172,7 @@ Now that I'm in the correct directory, I can run my program
 And it gives me the correct output.  Those `print` statements are how we display something to the screen from a Python file.  Before we could just type a calculation, or variable name, or function call, or whatever and it would display the result.  In a file though, we have to explicitly `print` it out.
 
 ## Moving on
-Look over this and play around with it until you feel comfortable with what we've done so far.  Try to write another function that converts from fahrenheit to celsius, and try it from the interpreter and from a Python file.  When you feel ready, move onto your first web page!
+Make sure you do the assignment for this lesson, available [here][2].  When you finish that and feel comfortable with this lesson, you can move onto the next lesson and make your first web page!
 
   [1]: http://www.sublimetext.com/
+  [2]: http://github.com/Dannnno/Computing_For_The_Web/wiki/assignment1

@@ -11,6 +11,10 @@
         <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Iteration>Iteration</a></li>
         <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Collections-With-Templates>Collections with Templates</a></li>
     </ul>
-    <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Prettifying-Your-Website>Prettifying your Website</li>
+    <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Prettifying-Your-Website>Prettifying your Website</a></li>
+</ul>
+<a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Assignments>Assignments</a>
+<ul>
+    <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/assignment1>Assignment 1</a></li>
 </ul>
 

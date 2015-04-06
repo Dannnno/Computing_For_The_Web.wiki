@@ -29,6 +29,10 @@
     </ul>
     <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Advanced-Topics>More Advanced Topics</a></li>
     <ul>
+        <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Users>Users</a></li>
+        <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Security>Security</a></li>
+        <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Emails>Emails</a></li>
+        <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Uploading-Files>Uploading Files</a></li>
         <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/LESS>LESS</a></li>
     </ul>
     <li><a href=https://github.com/Dannnno/Computing_For_The_Web/wiki/Mobile-Web-Development>Mobile Web Development</a></li>

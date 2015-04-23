@@ -9,71 +9,74 @@ In order to have access to the jQuery library in your scripts you'll need to lin
 ```html
 <!DOCTYPE HTML>
 <html>
-	<head>
-		<title>Learning jQuery</title>
-		<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
-		<!-- We get jQuery from the CDN (Content Delivery Network)-->
-	</head>
-	<body>
-		<h1>Change color using jQuery</h1>
-	</body>
+    <head>
+        <title>Learning jQuery</title>
+        <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+        <!-- We get jQuery from the CDN (Content Delivery Network)-->
+    </head>
+    <body>
+        <h1>Change color using jQuery</h1>
+    </body>
 </html>
 ```
 
 This will link to a stable version of jQuery.  For our purposes this version will be sufficient.
 
 ## Using jQuery
-jQuery has slightly different method of getting things than pure JavaScript.  Consider the following example.
+jQuery has a different method of doing things than pure JavaScript.  Consider the following example (assuming you have your flask directory set up properly).
 
+changeColor.html
 ```html
 <!DOCTYPE HTML>
 <html>
-	<head>
-		<title>Learning jQuery</title>
-		<script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
-		<!-- We get jQuery from the CDN (Content Delivery Network)-->
-		<link type='text/javascript' src="{{ url_for('static', filename='changeColor1.js') }}"></link>
-		<link type='text/javascript' src="{{ url_for('static', filename='changeColor2.js') }}"></link>
-		<style type="text/css" rel="stylesheet" href="{{ url_for('static', filename='changeColor.css') }}"> </style>
-	</head>
-	<body>
-		<h1 id='color'>Change color using jQuery</h1>
-		<div id='button1'>Click for JavaScript</div>
-		<div id='button2'>Click for jQuery</div>
-	</body>
+    <head>
+        <title>Learning jQuery</title>
+        <script type="text/javascript" src="http://ajax.googleapis.com/ajax/libs/jquery/1.11.2/jquery.min.js"></script>
+        <!-- We get jQuery from the CDN (Content Delivery Network)-->
+        <script type='text/javascript' src="{{ url_for('static', filename='changeColor1.js') }}"></script>
+        <script type='text/javascript' src="{{ url_for('static', filename='changeColor2.js') }}"></script>
+        <link type="text/css" rel="stylesheet" href="{{ url_for('static', filename='changeColor.css') }}"> </link>
+    </head>
+    <body>
+        <h1 id='color'>Change color using jQuery</h1>
+        <div id='button1'>Click for JavaScript</div>
+        <div id='button2'>Click for jQuery</div>
+    </body>
 </html>
 ```
 
 changeColor1.js
 ```javascript
-var button = document.getElementById('button1');
-var header = document.getElementById('color');
-button.onclick = function() {
-	header.style.color = "green";
-}		
+window.onload = function() {
+    var button = document.getElementById('button1');
+    var header = document.getElementById('color');
+    button.onclick = function() {
+        header.style.color = "green";
+    }       
+}
 ```
 
 changeColor2.js
 ```javascript
 $('document').ready(function() {
-	$('#button2').click(function () {
-		$('#color').css("color", "red");
-	});
+    $('#button2').click(function () {
+        $('#color').css("color", "red");
+    });
 });
 ```
 
 changeColor.css
 ```css
 #button1 {
-	height: 100px;
-	width: 100px;
-	background-color: green;
+    height: 100px;
+    width: 100px;
+    background-color: green;
 }
 
 #button2 {
-	height: 100px;
-	width: 100px;
-	background-color: red;
+    height: 100px;
+    width: 100px;
+    background-color: red;
 }
 ```
 
